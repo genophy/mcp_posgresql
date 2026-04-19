@@ -4,7 +4,7 @@
 
 ## 项目创作者
 
-Qwen3.6-35B-A3B-8bit 协助生成，出错也不是我一个人的错。
+Qwen3.6-35B-A3B-8bit 协助生成，出错也不是我一个人的错。^_^
 
 ## 功能
 
@@ -143,32 +143,32 @@ nohup python -m mcp_postgresql.main --host 0.0.0.0 --port 9036 > mcp.log 2>&1 &
 ### cline 案例
 `请用 mcp: postgresql-server 查询下 db_stock 数据库有多少条数据。`
 
-![cline 查询数据](./screenshot/p1.png)
+![cline 查询数据](screenshot/p1.webp)
 
 `请用 mcp: postgresql-server 查询下 t_stock 的表结构`
 
-![cline 查询表结构](./screenshot/p2.png) 
+![cline 查询表结构](screenshot/p2.webp) 
 
 `通过mcp ，在 db_stock 里， 新增一个表 t_user ， 字段名就是 登录名，密码 之类，你自己决定`
 
-![cline 创建表](./screenshot/p3.png)
+![cline 创建表](screenshot/p3.webp)
 
 `通过mcp ，在 db_stock 里， 为 t_user  创建10条数据，你随便组织。`
 
-![cline 插入数据](./screenshot/p4.png)
+![cline 插入数据](screenshot/p4.webp)
 
 
 `通过mcp ，在 db_stock 里， 将 t_user 的数据 登录名 为 lisi  的 邮箱  更新为 lisi2026@demo.com `
-![cline 更新数据](./screenshot/p5.png)
+![cline 更新数据](screenshot/p5.webp)
 
 `继续查询 lisi  的数据`
-![cline 查询更新后的数据](./screenshot/p6.png)
+![cline 查询更新后的数据](screenshot/p6.webp)
 
 `删除 t_user 表中的 lisi 数据`
-![cline 删除数据](./screenshot/p7.png)
+![cline 删除数据](screenshot/p7.webp)
 
 `删除 t_user 表`
-![cline 删除表](./screenshot/p8.png)
+![cline 删除表](screenshot/p8.webp)
 
 ## 高级功能
 
