@@ -1,0 +1,3 @@
+[postgresql]
+# PostgreSQL 连接配置
+POSTGRES_URI = "postgresql://eno:888888@192.168.8.100:5432/db_stock"

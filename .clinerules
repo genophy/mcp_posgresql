@@ -1,0 +1,14 @@
+# 这个目录是一个 python项目
+
+## 实现一个 mcp 服务端 
+- 协议 http
+- 端口号 9036
+
+## 功能
+- cline 调用 mcp 执行 对 远程 postgres 的操作
+- 从 项目目录的 .mcp/postgres.cnf 里获取 POSTGRE_URI 等配置
+- 支持对数据库的查询，增删改需要用户同意。
+- 支持复杂查询，和sql 脚本直接查询。方便 qwen3 等模型调用。
+
+## 生成 README.md 
+- 部署和操作 的详细说明
